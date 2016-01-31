@@ -1,1 +1,1 @@
-Welcome to the bioruby-vcf wiki!
+How to compare many VCFs using Ruby?
